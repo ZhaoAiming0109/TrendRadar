@@ -1,0 +1,27 @@
+# 新闻领域
+BBC News：http://feeds.bbci.co.uk/news/rss.xml
+CNN：http://rss.cnn.com/rss/edition_world.rss
+BBC中文网：https://www.bbc.com/zhongwen/simp/index.xml
+The Guardian：https://www.theguardian.com/world/rss
+NPR News：https://feeds.npr.org/1001/rss.xml
+ABC News：http://feeds.abcnews.com/abcnews/topstories
+德国之声：https://rss.dw.com/rdf/rss-chi-all
+半岛电视台：https://www.aljazeera.com/xml/rss/all.xml
+
+# 科技与AI领域
+OpenAI Blog：https://openai.com/blog/rss.xml
+DeepMind Blog：https://blog.research.google/feeds/posts/default?alt=rss
+HuggingFace Blog：https://huggingface.co/blog/feed.xml
+arXiv cs.AI：https://rss.arxiv.org/rss/cs.AI
+MIT Technology Review：https://www.technologyreview.com/feed/
+TechCrunch：https://techcrunch.com/feed/
+Wired：https://www.wired.com/feed/rss
+The Verge：https://www.theverge.com/rss/index.xml
+Ars Technica：https://feeds.arstechnica.com/arstechnica/index
+Hacker News：https://hnrss.org/frontpage
+爱范儿：https://www.ifanr.com/feed
+少数派：https://sspai.com/feed
+美团技术团队：https://tech.meituan.com/feed/
+Microsoft Dev Blog：https://devblogs.microsoft.com/feed/
+Cloudflare Blog：https://blog.cloudflare.com/rss/
+阮一峰的网络日志：http://www.ruanyifeng.com/blog/atom.xml

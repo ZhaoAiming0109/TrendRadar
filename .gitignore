@@ -20,3 +20,13 @@ Thumbs.db
 # Env
 .env
 .env.local
+
+# Data
+data/*.db
+data/*.db-*
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+.claude/settings.local.json
